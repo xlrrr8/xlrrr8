@@ -1,16 +1,26 @@
-## Hi there 👋
+# Aaryan
 
-<!--
-**xlrrr8/xlrrr8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python, Machine Learning & Full-Stack Developer based in Hyderabad, TS.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+- **Languages:** Python, JavaScript, C, SQL, HTML, CSS
+- **Frameworks & Platforms:** React, Node.js, Django, Git, GitHub, GCP
+- **Databases:** PostgreSQL, MySQL, MongoDB
+
+---
+
+## Selected Projects
+
+- **Chess AI** — Reinforcement learning chess engine
+- **Voice-Controlled Chess** — Hands-free voice-driven chess application
+- **Deepfake Detection** — Machine learning model for detecting manipulated media
+- **Voice-Controlled Library** — Voice-enabled library management system
+
+---
+
+## Contact
+
+Email: itzaaryan360@gmail.com
